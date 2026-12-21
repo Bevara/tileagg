@@ -1,0 +1,27 @@
+{
+    "name": "tileagg",
+    "version": "1.0.0",
+    "description": "HEVC tile tracks aggregator",
+    "filters": [
+        "tileagg"
+    ],
+    "help": "This filter puts the tiles of an HEVC picture, carried in tracks of their own (hvt1) next to a base track (hvc2), back into one stream that any HEVC decoder reads.",
+    "support": [
+        "video"
+    ],
+    "sources": "https://github.com/Bevara/tileagg",
+    "filter_source": {
+        "tileagg": "tileagg.c"
+    },
+    "Format": [
+        "HEVC tiles"
+    ],
+    "using": [
+        "mm_solver_1.0.11"
+    ],
+    "patents": {
+        "status": "licence-required",
+        "note": "HEVC bitstream; nothing is decoded here, the decoder that follows is the one concerned",
+        "checked": "2026-12-21"
+    }
+}
