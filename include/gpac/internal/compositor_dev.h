@@ -745,6 +745,9 @@ struct __tag_compositor
 	u32 reload_state;
 	char *reload_url;
 
+	/*upstream declares it next to async. The scene decoders built as side modules (btplay, bifsdec) read fields
+	of this structure, so a new one goes last: those built against an earlier GPAC keep working*/
+	Bool hide;
 };
 
 typedef struct
