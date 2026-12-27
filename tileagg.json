@@ -19,7 +19,8 @@
     "using": [
         "mm_solver_1.0.11",
         "mm_solver_1.0.17",
-        "mm_solver_1.0.18"
+        "mm_solver_1.0.18",
+        "mm_solver_1.0.20"
     ],
     "patents": {
         "status": "licence-required",
